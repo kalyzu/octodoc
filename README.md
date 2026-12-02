@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="octodoc logo" src="img/octodoc-wordmark.svg" width="35%"/>
+  <img alt="octodoc logo" src="img/octodoc-wordmark.svg" width="400px"/>
 </p>
 <p align="center">
   The markdown editor that's eight times better. 🐙
