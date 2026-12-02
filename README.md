@@ -1,3 +1,10 @@
-# octodoc
+<p align="center">
+  <img alt="octodoc logo" src="img/octodoc-wordmark.svg" width="35%"/>
+</p>
+<p align="center">
+  The markdown editor that's eight times better. 🐙
+</p>
 
-The markdown editor that's eight times better. 🐙
+---
+
+_Status: Coming soon!_
